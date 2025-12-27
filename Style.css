@@ -1,0 +1,157 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* background blur */
+.bg{
+    position:fixed;
+    inset:0;
+    backdrop-filter:blur(10px);
+    z-index:0;
+}
+
+.container{
+    position:relative;
+    z-index:2;
+}
+
+/* CARD */
+.payment-card{
+    width:420px;
+    min-height:680px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    padding:32px 22px 22px;   /* 🔥 TOP SPACE FIX */
+    color:#fff;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+    overflow:visible;
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    margin-bottom:16px;
+    padding-top:10px;        /* 🔥 PHOTO SAFE AREA */
+}
+
+/* PROFILE PHOTO */
+.profile-img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    border:3px solid #fff;
+    object-fit:cover;
+    display:block;
+    margin:0 auto 12px;
+    position:relative;
+    z-index:5;
+}
+
+/* RUNNING TEXT */
+.marquee{
+    width:100%;
+    overflow:hidden;
+    white-space:nowrap;
+    margin:6px 0;
+}
+
+.marquee span{
+    display:inline-block;
+    padding-left:100%;
+    font-size:14px;
+    font-weight:600;
+    color:#00ffcc;
+    animation: runText 8s linear infinite;
+}
+
+@keyframes runText{
+    from{ transform:translateX(0); }
+    to{ transform:translateX(-100%); }
+}
+
+.sub-text{
+    font-size:13px;
+    opacity:0.85;
+}
+
+/* FORM */
+.form input{
+    width:100%;
+    padding:14px;
+    margin-bottom:14px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    font-size:15px;
+}
+
+/* PRICE DIBBA */
+.price-box{
+    background:rgba(0,0,0,0.35);
+    border-radius:12px;
+    padding:14px;
+    margin:16px 0;
+    font-size:15px;
+}
+
+.price-box .row{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:8px;
+}
+
+.strike{
+    text-decoration:line-through;
+    opacity:0.7;
+}
+
+.coupon{
+    color:#00ffcc;
+    font-weight:600;
+}
+
+.total{
+    border-top:1px solid rgba(255,255,255,0.3);
+    padding-top:8px;
+    font-weight:bold;
+    font-size:16px;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:15px;
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.msg{
+    margin-top:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+
+
